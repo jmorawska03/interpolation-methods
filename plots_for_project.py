@@ -12,7 +12,7 @@ def plot_interpolation(distance, height, interpolation_node, interpolation_node_
     plt.yscale("log")
     plt.legend(loc="upper right")
     plt.grid()
-    #plt.savefig(title + ".png")
+   #plt.savefig("plots/" + title + ".png")
     plt.show()
 
 

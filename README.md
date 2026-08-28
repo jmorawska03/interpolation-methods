@@ -24,6 +24,19 @@ Implemented methods:
 The detailed description of the algorithms, results and diagrams are presented in the project report.
 **[View the full report (sprawozdanie.pdf)](Sprawozdanie.pdf)**
 
+## Setup and Execution
+1. Install required libraries:
+```bash
+pip install pandas matplotlib numpy
+```
+2. Use provided height profiles dataset.
+3. Run the script:
+
+```bash
+python main.py
+```
+The generated plots will appear in the `plots/` folder.
+
 ## Key Conclusions
 Empirical evaluation reveals that Lagrange interpolation on equidistant nodes becomes unstable at high node counts, causing severe boundary oscillations (Runge's phenomenon) that heavily distort steep terrain profiles. Switching to Chebyshev node distributions eliminates these edge oscillations and stabilizes high-degree polynomial curves, though it may still smooth out localized features. Overall, cubic spline interpolation proves to be the most accurate and reliable method, delivering smooth, detailed profile reconstructions without introducing artificial artifacts or numerical divergence.
 
